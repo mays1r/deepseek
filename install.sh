@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
-sudo pacman -S --needed --noconfirm niri quickshell-git kitty fuzzel swaync \
+sudo pacman -S --needed --noconfirm niri kitty fuzzel swaync \
   starship fastfetch hyprlock hypridle papirus-icon-theme \
-  ttf-jetbrains-mono-nerd ttf-inter adw-gtk-theme qt6ct kvantum \
+  ttf-jetbrains-mono-nerd inter-font adw-gtk-theme qt6ct kvantum \
   grim slurp wl-clipboard polkit-kde-agent
 DOT="$PWD"
 BK="$HOME/.dotfiles-backup-$(date +%Y%m%d-%H%M%S)"
